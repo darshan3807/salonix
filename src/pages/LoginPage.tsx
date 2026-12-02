@@ -144,43 +144,6 @@ export const LoginPage: React.FC = () => {
               </>
             )}
           </button>
-          <div className="pt-2">
-            <div className="text-center text-xs font-semibold text-slate-400 mb-2 uppercase tracking-wider">
-              Or Try 1-Click Demo Accounts
-            </div>
-            <div className="grid grid-cols-3 gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  setEmail('user@salonix.com');
-                  setPassword('password123');
-                }}
-                className="p-2 bg-purple-50 hover:bg-purple-100 text-purple-800 rounded-lg text-xs font-semibold border border-purple-200 text-center transition-colors cursor-pointer"
-              >
-                👤 Customer
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setEmail('owner@salonix.com');
-                  setPassword('password123');
-                }}
-                className="p-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 rounded-lg text-xs font-semibold border border-indigo-200 text-center transition-colors cursor-pointer"
-              >
-                ✂️ Salon Owner
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setEmail('admin@salonix.com');
-                  setPassword('password123');
-                }}
-                className="p-2 bg-amber-50 hover:bg-amber-100 text-amber-900 rounded-lg text-xs font-semibold border border-amber-200 text-center transition-colors cursor-pointer"
-              >
-                🛡️ Admin
-              </button>
-            </div>
-          </div>
         </form>
 
         {/* Footer / Switch to Signup */}
